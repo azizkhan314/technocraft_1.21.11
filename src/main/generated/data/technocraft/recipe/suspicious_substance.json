@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:water_bucket",
+    "minecraft:netherite_shovel",
+    "technocraft:unstable_uranium"
+  ],
+  "result": {
+    "count": 1,
+    "id": "technocraft:suspicious_substance"
+  }
+}
